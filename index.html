@@ -132,7 +132,13 @@ a{color:inherit}
 .arr{flex:1;min-width:16px;border-top:3px dashed #000;position:relative;margin:0 4px}
 .arr::after{content:"";position:absolute;right:-2px;top:-8px;border:6px solid transparent;border-left:8px solid #000;border-right:0}
 .logos{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:8px 0 14px}
-.logos img.cdelogo{height:120px}
+.cdeb{text-align:center}
+.cdeb .cdelogo{display:block;height:110px;width:auto;margin:4px auto 10px}
+.cdeb .eulogo2{display:block;height:48px;width:auto;margin:6px auto 4px}
+.cdeb hr{border:0;border-top:1px dotted #000;margin:16px 0 12px}
+.cdeb h3{margin:0 0 10px}
+.plogos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 28px;margin:0 0 12px}
+.plogos img{height:48px;width:auto;max-width:100%}
 .logos img{height:56px;width:auto;max-width:100%}
 .signs{position:relative}
 .signs.one{grid-template-columns:minmax(0,1fr);width:min(300px,100%);margin-inline:auto}
@@ -356,15 +362,16 @@ figcaption{font:16px/1.2 "VT323",monospace;color:#333;margin-top:4px}
     </div>
   </section>
 
-  <section class="win" id="w-cde" data-x="30" data-y="8" hidden aria-labelledby="t-cde">
+  <section class="win" id="w-cde" data-x="30" data-y="6" hidden aria-labelledby="t-cde">
     <div class="tb"><button class="x" aria-label="Close"></button><h2 id="t-cde">Programme &amp; funding</h2></div>
-    <div class="bd">
-      <div class="logos"><img class="cdelogo" src="img/logo-cde.png" alt="Copernicus Master in Digital Earth logo"></div>
-      <p>Co-funded by the European Union. Erasmus Mundus Joint Master (EMJM) &ldquo;Copernicus Master in Digital Earth&rdquo;: <a href="https://www.master-cde.eu" target="_blank" rel="noopener" style="white-space:nowrap">www.master-cde.eu</a></p>
-      <div class="logos"><img src="img/eu-cofunded.jpg" alt="Co-funded by the European Union"></div>
+    <div class="bd cdeb">
+      <img class="cdelogo" src="img/logo-cde.png" alt="Copernicus Master in Digital Earth logo">
+      <p>Erasmus Mundus Joint Master (EMJM) &ldquo;Copernicus Master in Digital Earth&rdquo;<br><a href="https://www.master-cde.eu" target="_blank" rel="noopener">www.master-cde.eu</a></p>
+      <img class="eulogo2" src="img/eu-cofunded.jpg" alt="Co-funded by the European Union">
+      <hr>
       <h3>Partner universities</h3>
-      <div class="logos"><img src="img/logo-plus.png" alt="Paris Lodron University of Salzburg"><img src="img/logo-upol.png" alt="Palack&yacute; University Olomouc"><img src="img/logo-ubs.png" alt="Universit&eacute; Bretagne Sud"></div>
-      <ul><li>Paris Lodron University of Salzburg (PLUS), Austria</li><li>Palack&yacute; University Olomouc, Czech Republic</li><li>Universit&eacute; Bretagne Sud (UBS), France</li></ul>
+      <div class="plogos"><img src="img/logo-plus.png" alt="Paris Lodron University of Salzburg"><img src="img/logo-upol.png" alt="Palack&yacute; University Olomouc"><img src="img/logo-ubs.png" alt="Universit&eacute; Bretagne Sud"></div>
+      <p class="meta">Paris Lodron University of Salzburg (Austria) &middot; Palack&yacute; University Olomouc (Czech Republic) &middot; Universit&eacute; Bretagne Sud (France)</p>
     </div>
   </section>
 
